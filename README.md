@@ -5,14 +5,7 @@ No bootcamp. Just public reports, PortSwigger labs, and 12-hour days.
 
 ### Read this to get an idea: [ATO-via-leaked-session-cookie-745324](https://github.com/MalikHettige/Bug-bounty-reports/blob/main/disclosed-report-analysis/Authentication/ATO-via-leaked-session-cookie-745324.md)
 
-This repo is how I learn: I take disclosed reports, reverse-engineer the
-methodology, and write how *I* would have found each bug. Not summaries.
-Not copy-paste. My own recon, my own testing steps, my own mistakes.
-Real triage data is the closest thing to ground truth for pattern
-recognition.
-Real VDP/paid-program submissions live here too, in `live-hunts/`, once
-there's something to submit. Lab practice (PortSwigger, HTB) lives in a
-separate repo — [Bug-bounty-writeups](https://github.com/MDHettige17BBH/Bug-bounty-writeups).
+This repo is how I learn: I take disclosed reports, reverse-engineer the methodology, and write how *I* would have found each bug. Not summaries. Not copy-paste. My own recon, my own testing steps, my own mistakes. Real triage data is the closest thing to ground truth for pattern recognition. Real VDP/paid-program submissions live here too, in `live-hunts/`, once there's something to submit. Lab practice (PortSwigger, HTB) lives in a separate repo — [Bug-bounty-writeups](https://github.com/MDHettige17BBH/Bug-bounty-writeups).
 
 **Focus areas:** Access Control | Authentication | Business Logic
 
@@ -63,8 +56,6 @@ program.
 - **X:** [Twitter - where I document the most](https://x.com/MalikHettige)
 - **Medium:** [Blog account](https://medium.com/@MalikHettige)
 - **HackerOne:** [malikdishan](https://hackerone.com/malikdishan)
-- **Discord:** lokimdmischef
 - **Email:** malikdishan09@gmail.com
-- **Location:** Colombo, Sri Lanka
 
 Open to collaboration, mentorship, and program invitations.
